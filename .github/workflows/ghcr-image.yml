@@ -54,4 +54,4 @@ jobs:
         run: |
           docker run --rm --pull always --network none --read-only \
             --entrypoint node "ghcr.io/rkasumi/bgg-shelf@$IMAGE_DIGEST" \
-            -e 'const assert = require("node:assert/strict"); assert.equal(process.version, "v24.22.1"); console.log(JSON.stringify({node: process.version, brotli: process.versions.brotli, openssl: process.versions.openssl}));'
+            -e 'const assert = require("node:assert/strict"); assert.equal(process.version, "v24.24.0"); console.log(JSON.stringify({node: process.version, brotli: process.versions.brotli, openssl: process.versions.openssl}));'
